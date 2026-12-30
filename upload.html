@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Result — Gradely</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">G</span>
+            <span>Gradely</span>
+          </a>
+          <nav>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="upload.html" class="nav-link active">Upload Results</a>
+            <a href="dashboard.html#history" class="nav-link">My Results</a>
+            <a href="dashboard.html#chart" class="nav-link">Performance Analytics</a>
+            <a href="login.html" class="nav-link" style="color: #be123c">Logout</a>
+          </nav>
+        </div>
+        <div style="font-size: 0.75rem; color: var(--muted)">HTML/CSS Demo Preview</div>
+      </aside>
+
+      <div class="main-col">
+        <header class="topbar">
+          <div>
+            <strong>Aarav Sharma</strong>
+            <span class="usn-pill" style="margin-left: 8px">1RV22CS001</span>
+          </div>
+          <a href="dashboard.html" class="btn btn-outline">Back to Dashboard</a>
+        </header>
+
+        <main class="main-content" style="max-width: 780px">
+          <h1 style="font-size: 1.5rem">Upload Result Screenshot</h1>
+          <p style="font-size: 0.88rem; color: var(--muted)">
+            Upload your official VTU result screenshot in JPG, JPEG, or PNG format (max 5 MB).
+          </p>
+
+          <div class="card" style="margin-top: 18px">
+            <form action="dashboard.html" method="get">
+              <div class="dropzone">
+                <p style="font-weight: 600">Select your VTU result screenshot</p>
+                <p style="font-size: 0.82rem; color: var(--muted); margin: 6px 0 14px">
+                  Supported formats: JPG, JPEG, PNG • Max 5 MB
+                </p>
+                <input type="file" accept=".jpg,.jpeg,.png" />
+              </div>
+
+              <div style="margin-top: 18px; display: flex; justify-content: flex-end; gap: 10px">
+                <a href="dashboard.html" class="btn btn-outline">Cancel</a>
+                <button type="submit" class="btn btn-primary">Upload &amp; Preview</button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

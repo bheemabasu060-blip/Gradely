@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — Gradely</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">G</span>
+            <span>Gradely</span>
+          </a>
+          <nav>
+            <a href="dashboard.html" class="nav-link active">Dashboard</a>
+            <a href="upload.html" class="nav-link">Upload Results</a>
+            <a href="dashboard.html#history" class="nav-link">My Results</a>
+            <a href="dashboard.html#chart" class="nav-link">Performance Analytics</a>
+            <a href="login.html" class="nav-link" style="color: #be123c">Logout</a>
+          </nav>
+        </div>
+        <div style="font-size: 0.75rem; color: var(--muted)">HTML/CSS Demo Preview</div>
+      </aside>
+
+      <div class="main-col">
+        <header class="topbar">
+          <div>
+            <strong>Aarav Sharma</strong>
+            <div style="margin-top: 2px">
+              <span class="usn-pill">1RV22CS001</span>
+              <span style="font-size: 0.78rem; color: var(--muted); margin-left: 6px">CSE • Sem 5</span>
+            </div>
+          </div>
+          <a href="upload.html" class="btn btn-primary">Upload Result</a>
+        </header>
+
+        <main class="main-content">
+          <h1 style="font-size: 1.5rem">Academic Dashboard</h1>
+          <p style="font-size: 0.88rem; color: var(--muted)">
+            Sample static preview of your verified semester performance and CGPA progression.
+          </p>
+
+          <div class="stats-grid">
+            <div class="card">
+              <div class="stat-label">Overall CGPA</div>
+              <div class="stat-value">8.74</div>
+              <div class="stat-sub">79.9% equiv. (VTU CBCS)</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Latest SGPA</div>
+              <div class="stat-value">9.10</div>
+              <div class="stat-sub">Semester 4</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Semesters Completed</div>
+              <div class="stat-value">4</div>
+              <div class="stat-sub">Verified records</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Total Credits Earned</div>
+              <div class="stat-value">80</div>
+              <div class="stat-sub">of 80 attempted</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Active Backlogs</div>
+              <div class="stat-value">0</div>
+              <div class="stat-sub">All clear</div>
+            </div>
+          </div>
+
+          <div id="chart" class="card chart-box">
+            <h2 style="font-size: 1rem">Semester-wise SGPA Progression</h2>
+            <div class="bars">
+              <div class="bar-col">
+                <span class="bar-val">8.35</span>
+                <div class="bar-fill" style="height: 83.5%"></div>
+                <span class="bar-lbl">Sem 1</span>
+              </div>
+              <div class="bar-col">
+                <span class="bar-val">8.60</span>
+                <div class="bar-fill" style="height: 86%"></div>
+                <span class="bar-lbl">Sem 2</span>
+              </div>
+              <div class="bar-col">
+                <span class="bar-val">8.90</span>
+                <div class="bar-fill" style="height: 89%"></div>
+                <span class="bar-lbl">Sem 3</span>
+              </div>
+              <div class="bar-col">
+                <span class="bar-val">9.10</span>
+                <div class="bar-fill" style="height: 91%"></div>
+                <span class="bar-lbl">Sem 4</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="history" class="card" style="margin-top: 22px">
+            <h2 style="font-size: 1rem">Semester-wise Result History</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Semester</th>
+                    <th>Session</th>
+                    <th>SGPA</th>
+                    <th>Credits</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Semester 4</strong></td>
+                    <td>Jun / Jul 2024</td>
+                    <td><strong style="color: var(--primary)">9.10</strong></td>
+                    <td>20 / 20</td>
+                    <td><span class="pill-pass">PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Semester 3</strong></td>
+                    <td>Dec 2023 / Jan 2024</td>
+                    <td><strong style="color: var(--primary)">8.90</strong></td>
+                    <td>20 / 20</td>
+                    <td><span class="pill-pass">PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Semester 2</strong></td>
+                    <td>Jun / Jul 2023</td>
+                    <td><strong style="color: var(--primary)">8.60</strong></td>
+                    <td>20 / 20</td>
+                    <td><span class="pill-pass">PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Semester 1</strong></td>
+                    <td>Dec 2022 / Jan 2023</td>
+                    <td><strong style="color: var(--primary)">8.35</strong></td>
+                    <td>20 / 20</td>
+                    <td><span class="pill-pass">PASS</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

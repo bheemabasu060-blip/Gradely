@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register — Gradely</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">G</span>
+          <span>Gradely</span>
+        </a>
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn-outline">Student Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="auth-wrap">
+      <div class="auth-card" style="max-width: 540px">
+        <h1>Create your student account</h1>
+        <p class="sub">Your Academic Performance, Simplified.</p>
+
+        <form action="dashboard.html" method="get">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input id="fullName" type="text" placeholder="Aarav Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="usn">USN *</label>
+              <input id="usn" type="text" placeholder="1RV22CS001" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input id="email" type="email" placeholder="aarav@college.edu" required />
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="password">Password *</label>
+              <input id="password" type="password" placeholder="Min. 6 characters" required />
+            </div>
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password *</label>
+              <input id="confirmPassword" type="password" placeholder="Re-enter password" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="college">College Name *</label>
+            <input id="college" type="text" placeholder="R.V. College of Engineering" required />
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="department">Department *</label>
+              <input id="department" type="text" placeholder="Computer Science &amp; Engg." required />
+            </div>
+            <div class="form-group">
+              <label for="semester">Current Semester *</label>
+              <select id="semester">
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+                <option>Semester 3</option>
+                <option>Semester 4</option>
+                <option selected>Semester 5</option>
+                <option>Semester 6</option>
+                <option>Semester 7</option>
+                <option>Semester 8</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px">Register</button>
+        </form>
+
+        <p class="auth-footer">
+          Already have an account? <a href="login.html">Sign in</a>
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
